@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo page - Mobile Friendly Test</title>
+<link rel="icon" href="../assets/icon32.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1f2328;background:#fff}
+nav{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;border-bottom:1px solid #e5e7eb}
+.logo{font-weight:700;font-size:18px;color:#1f9d55}
+nav a{color:#1f2328;text-decoration:none;margin-left:18px;padding:10px 0;display:inline-block}
+.hero{text-align:center;padding:56px 20px 40px;background:linear-gradient(160deg,#eaf6ef,#eef3f8)}
+.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.15;margin:0 0 14px}
+.hero p{font-size:18px;color:#4b5563;max-width:560px;margin:0 auto 26px}
+.btn{display:inline-block;background:#1f9d55;color:#fff;text-decoration:none;font-weight:600;padding:14px 26px;border-radius:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:1040px;margin:40px auto;padding:0 20px}
+.card{background:#f5f7f9;border-radius:16px;padding:22px}
+.card h3{margin:0 0 6px}
+.card p{margin:0;color:#4b5563}
+.photo{width:100%;height:180px;object-fit:cover;border-radius:12px;background:linear-gradient(135deg,#bfe5cf,#c9d8ea);display:block;margin-bottom:14px}
+footer{border-top:1px solid #e5e7eb;padding:24px 20px;text-align:center;color:#6b7280;font-size:14px}
+/* Small, tightly packed footer links: the tester flags them as hard to tap. */
+footer .links a{font-size:12px;color:#6b7280;margin:0 1px}
+@media (max-width:600px){nav .menu a:not(:last-child){display:none}}
+</style>
+</head>
+<body>
+<nav>
+  <span class="logo">Sunny Bakery</span>
+  <span class="menu"><a href="#menu">Menu</a><a href="#about">About</a><a href="#order">Order</a></span>
+</nav>
+<section class="hero">
+  <h1>Fresh bread every morning</h1>
+  <p>A sample page for trying the Mobile Friendly Test extension. Click the green icon in your toolbar to see it on a phone, a tablet and a desktop.</p>
+  <a class="btn" href="#order">Order for tomorrow</a>
+</section>
+<section class="cards" id="menu">
+  <div class="card"><div class="photo" role="img" aria-label=""></div><h3>Sourdough</h3><p>Slow-fermented for 24 hours, baked on stone.</p></div>
+  <div class="card"><div class="photo" role="img" aria-label=""></div><h3>Croissants</h3><p>Butter layers, crisp outside and soft inside.</p></div>
+  <div class="card"><div class="photo" role="img" aria-label=""></div><h3>Cinnamon rolls</h3><p>Warm, sweet and ready by 8 am.</p></div>
+</section>
+<footer>
+  <div class="links"><a href="#">Terms</a>|<a href="#">Privacy</a>|<a href="#">Jobs</a>|<a href="#">Press</a></div>
+  <p>Demo page for <a href="../">Mobile Friendly Test</a>. Sunny Bakery is not a real business.</p>
+</footer>
+</body>
+</html>
